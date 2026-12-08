@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-next-prompt",
+  "version": "1.0.0",
+  "description": "MIT-licensed Antigravity plugin that predicts 3 clickable next-prompt suggestions using customizable multi-protocol LLM APIs (OpenAI, Anthropic, Gemini, Ollama, etc.).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "bridge": "node src/settings-bridge.mjs",
+    "test": "node --test test/plugin.test.mjs",
+    "install:win": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-local.ps1 -WithSettingsSidebar"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "mcp-app",
+    "next-prompt",
+    "prompt-suggester",
+    "openai",
+    "anthropic",
+    "gemini"
+  ]
+}

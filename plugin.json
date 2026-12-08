@@ -1,0 +1,11 @@
+{
+  "name": "next-prompt-suggester",
+  "displayName": "Next-Prompt Suggester",
+  "description": "Predict 3 clickable next-step follow-up prompts below replies using your own OpenAI-compatible, Anthropic, Gemini, or local Ollama API keys, with built-in Antigravity Settings UI.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开下一句预测 API 设置面板，帮我导入或配置 OpenAI / DeepSeek / Gemini 密钥",
+    "根据当前对话内容生成 3 条下一句预测建议",
+    "测试当前激活的预测 API 连通性与响应延迟"
+  ]
+}
