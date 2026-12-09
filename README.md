@@ -11,6 +11,10 @@
   </p>
 
   <p>
+    <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+  </p>
+
+  <p>
     <a href="#界面预览">界面预览</a> ·
     <a href="#核心特性">核心特性</a> ·
     <a href="#支持协议矩阵">支持协议</a> ·
