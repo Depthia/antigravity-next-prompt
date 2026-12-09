@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" fill="none">
+  <rect width="900" height="280" rx="16" fill="#101217"/>
+  <rect x="1" y="1" width="898" height="278" rx="15" stroke="#262B38" stroke-width="1.5"/>
+
+  <text x="32" y="38" fill="#E6E9F2" font-family="system-ui, PingFang SC, sans-serif" font-size="15" font-weight="700">Next-Prompt Suggester · 系统架构与本地密钥隔离链路</text>
+
+  <!-- Box 1: Antigravity UI -->
+  <rect x="32" y="66" width="230" height="176" rx="12" fill="#181C26" stroke="#4D5F99" stroke-width="1.4"/>
+  <text x="52" y="96" fill="#A5B4FC" font-family="system-ui, PingFang SC, sans-serif" font-size="13.5" font-weight="700">Antigravity 界面层</text>
+  <rect x="48" y="114" width="198" height="46" rx="8" fill="#12151E" stroke="#2D3448"/>
+  <text x="60" y="134" fill="#E6E9F2" font-family="system-ui, PingFang SC, sans-serif" font-size="12">内联 3 条预测胶囊</text>
+  <text x="60" y="151" fill="#8A92A6" font-family="ui-monospace, monospace" font-size="10.5">ui://next-prompt/pills.html</text>
+  <rect x="48" y="172" width="198" height="52" rx="8" fill="#12151E" stroke="#2D3448"/>
+  <text x="60" y="192" fill="#E6E9F2" font-family="system-ui, PingFang SC, sans-serif" font-size="12">设置侧栏 + MCP App 设置页</text>
+  <text x="60" y="210" fill="#8A92A6" font-family="ui-monospace, monospace" font-size="10.5">✦ Next-Prompt 预测</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M264 154H324" stroke="#6C82FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M318 148L326 154L318 160" stroke="#6C82FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="270" y="142" fill="#9AA5CE" font-family="ui-monospace, monospace" font-size="10">MCP / CDP</text>
+
+  <!-- Box 2: Local Zero-Dep Server -->
+  <rect x="330" y="66" width="244" height="176" rx="12" fill="#181C26" stroke="#3B7A62" stroke-width="1.4"/>
+  <text x="350" y="96" fill="#52D69A" font-family="system-ui, PingFang SC, sans-serif" font-size="13.5" font-weight="700">本地零依赖 Node 服务</text>
+  <rect x="346" y="114" width="212" height="46" rx="8" fill="#12151E" stroke="#2D3448"/>
+  <text x="358" y="134" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">server.mjs + settings-bridge</text>
+  <text x="358" y="151" fill="#8A92A6" font-family="system-ui, PingFang SC, sans-serif" font-size="10.5">visibility: ["app"] 密钥隔离</text>
+  <rect x="346" y="172" width="212" height="52" rx="8" fill="#12151E" stroke="#2D3448"/>
+  <text x="358" y="192" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">providers.json (本地落盘)</text>
+  <text x="358" y="210" fill="#8A92A6" font-family="system-ui, PingFang SC, sans-serif" font-size="10.5">API Key 绝不进入对话模型上下文</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M576 154H636" stroke="#52D69A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M630 148L638 154L630 160" stroke="#52D69A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="584" y="142" fill="#8AD8B4" font-family="ui-monospace, monospace" font-size="10">HTTPS/LAN</text>
+
+  <!-- Box 3: Multi-Protocol APIs -->
+  <rect x="642" y="66" width="226" height="176" rx="12" fill="#181C26" stroke="#8C6B3F" stroke-width="1.4"/>
+  <text x="662" y="96" fill="#FFC279" font-family="system-ui, PingFang SC, sans-serif" font-size="13.5" font-weight="700">多协议大模型 API</text>
+  <text x="662" y="128" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">• OpenAI Chat Completions</text>
+  <text x="662" y="152" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">• OpenAI Responses API</text>
+  <text x="662" y="176" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">• Anthropic Claude Messages</text>
+  <text x="662" y="200" fill="#E6E9F2" font-family="ui-monospace, monospace" font-size="11.5">• Google Gemini REST API</text>
+  <text x="662" y="224" fill="#9AA5CE" font-family="system-ui, PingFang SC, sans-serif" font-size="11">• DeepSeek / Ollama / OneAPI</text>
+</svg>

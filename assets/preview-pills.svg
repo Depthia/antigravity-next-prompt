@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1015"/>
+      <stop offset="100%" stop-color="#151822"/>
+    </linearGradient>
+    <linearGradient id="pillHover" x1="0" y1="0" x2="420" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232838"/>
+      <stop offset="100%" stop-color="#1D2130"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="360" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="878" height="358" rx="17" stroke="#282D3B" stroke-width="1.5"/>
+
+  <!-- Mock Assistant Reply -->
+  <text x="44" y="54" fill="#E6E9F2" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="500">后续新开会话或执行 </text>
+  <rect x="206" y="34" width="88" height="26" rx="6" fill="#1E2433" stroke="#313A52"/>
+  <text x="218" y="52" fill="#89B4FA" font-family="ui-monospace, Consolas, monospace" font-size="14">/compact</text>
+  <text x="304" y="54" fill="#E6E9F2" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="500"> 后，技能列表就会自动刷新并加载最新插件配置。</text>
+
+  <!-- Telemetry Line -->
+  <text x="44" y="92" fill="#8A93A6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">Antigravity · Next-Prompt Suggester · Inline MCP App Preview</text>
+  <line x1="44" y1="112" x2="836" y2="112" stroke="#232734" stroke-width="1"/>
+
+  <!-- Pill 1 -->
+  <rect x="44" y="132" width="380" height="44" rx="12" fill="#1C1F26" stroke="#343A4A" stroke-width="1.2"/>
+  <text x="64" y="159" fill="#E5E8F0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15">帮我查看当前还剩下哪些技能</text>
+  <text x="394" y="160" fill="#9AA3B5" font-family="system-ui, sans-serif" font-size="16">→</text>
+
+  <!-- Pill 2 (Highlighted Hover State) -->
+  <rect x="44" y="188" width="404" height="44" rx="12" fill="url(#pillHover)" stroke="#6C82FF" stroke-width="1.4"/>
+  <text x="64" y="215" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15">把备份文件夹也一起彻底删掉吧</text>
+  <text x="418" y="216" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="16">→</text>
+  <rect x="466" y="198" width="128" height="24" rx="12" fill="#232B45" stroke="#4D5F99"/>
+  <text x="480" y="214" fill="#B8C7FF" font-family="system-ui, PingFang SC, sans-serif" font-size="11.5">点击即可一键发送</text>
+
+  <!-- Pill 3 -->
+  <rect x="44" y="244" width="390" height="44" rx="12" fill="#1C1F26" stroke="#343A4A" stroke-width="1.2"/>
+  <text x="64" y="271" fill="#E5E8F0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15">执行 /compact 刷新一下技能列表</text>
+  <text x="404" y="272" fill="#9AA3B5" font-family="system-ui, sans-serif" font-size="16">→</text>
+
+  <!-- Meta Bar -->
+  <text x="46" y="322" fill="#7D8597" font-family="ui-monospace, Consolas, sans-serif" font-size="12">DeepSeek (OpenAI 兼容) · deepseek-chat · 342ms</text>
+  <rect x="366" y="305" width="66" height="24" rx="7" fill="#1A1D24" stroke="#343A4A"/>
+  <text x="381" y="321" fill="#C7CDD9" font-family="system-ui, PingFang SC, sans-serif" font-size="12">换一批</text>
+</svg>
